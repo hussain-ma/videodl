@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "1.56",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.56/videodl-1.56.apk",
-  "notes": "إصلاح سرعة جلب يوتيوب بسباق عملاء ومضيف بديل، وإصلاح نصوص أزرار الجودة.",
-  "sha256": "9c8a5c0ae07e4d59ba3080e602cdc1c180a7824158289f8ad102bda93bac78f2",
-  "size": 59764699
+  "versionCode": 57,
+  "versionName": "1.57",
+  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.57/videodl-1.57.apk",
+  "notes": "خصائص جديدة: عدة روابط دفعة واحدة، قص مقطع، استخراج صوت وتحويل صيغ، وجودة حسب الشبكة.",
+  "sha256": "e8cccab563bc6e4d13d5c6eec54219630e793ea5b13b7c8a7b1d545f0c884758",
+  "size": 59802727
 }
