@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.52",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.52/videodl-1.52.apk",
-  "notes": "تحديث داخل التطبيق بشريط تقدم وزر تثبيت، دون الانتقال للمتصفح.",
-  "sha256": "8187ee2f0b2afb42a0a537942b1c3c8632d1409d475082b1a552739c2dc834e2",
-  "size": 59721003
+  "versionCode": 53,
+  "versionName": "1.53",
+  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.53/videodl-1.53.apk",
+  "notes": "إصلاح عنوان فيديو فيسبوك ووسم HD لأعلى دقة.",
+  "sha256": "14cb139096533c012d3a000bf42052f0b5ae4b0fe83d5eff9e0837c8de4e1921",
+  "size": 59724735
 }
