@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.55",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.55/videodl-1.55.apk",
-  "notes": "تصميم احترافي جديد بهوية موحدة وبطاقة نتيجة بصورة مصغرة وخيارات جودة أوضح.",
-  "sha256": "e7819976ee5131a560a4d26369473564dca61875f5005a04e48a97ec66b4caa2",
-  "size": 59763151
+  "versionCode": 56,
+  "versionName": "1.56",
+  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.56/videodl-1.56.apk",
+  "notes": "إصلاح سرعة جلب يوتيوب بسباق عملاء ومضيف بديل، وإصلاح نصوص أزرار الجودة.",
+  "sha256": "9c8a5c0ae07e4d59ba3080e602cdc1c180a7824158289f8ad102bda93bac78f2",
+  "size": 59764699
 }
