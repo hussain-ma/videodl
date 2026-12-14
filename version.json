@@ -1,12 +1,8 @@
 {
-  "notes": "تسريع جلب فيديوهات فيسبوك وتحسين الأداء العام للتطبيق.",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.51/videodl-1.51.apk",
-  "versionCode": 51,
-  "versionName": "1.51"
+  "versionCode": 52,
+  "versionName": "1.52",
+  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.52/videodl-1.52.apk",
+  "notes": "تحديث داخل التطبيق بشريط تقدم وزر تثبيت، دون الانتقال للمتصفح.",
+  "sha256": "8187ee2f0b2afb42a0a537942b1c3c8632d1409d475082b1a552739c2dc834e2",
+  "size": 59721003
 }
-
-
-
-
-
-
