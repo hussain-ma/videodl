@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "1.54",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.54/videodl-1.54.apk",
-  "notes": "مركز تحديث مدمج داخل التطبيق دون نوافذ منبثقة.",
-  "sha256": "d63477d067bcae41d15edb429320715ff7ca7bb11e430bbcba1c9792fa8e1b76",
-  "size": 59735631
+  "versionCode": 55,
+  "versionName": "1.55",
+  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.55/videodl-1.55.apk",
+  "notes": "تصميم احترافي جديد بهوية موحدة وبطاقة نتيجة بصورة مصغرة وخيارات جودة أوضح.",
+  "sha256": "e7819976ee5131a560a4d26369473564dca61875f5005a04e48a97ec66b4caa2",
+  "size": 59763151
 }
