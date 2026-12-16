@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "1.58",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.58/videodl-1.58.apk",
-  "notes": "مدير تخزين وتنظيف آمن، إحصاءات تنزيل، واستئناف تلقائي عند عودة الشبكة.",
-  "sha256": "fdd8434aa4cb5702e695c97546a8a4aacea07ccbb21deca3f61c853c6361cc69",
-  "size": 59847339
+  "versionCode": 59,
+  "versionName": "1.59",
+  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.59/videodl-1.59.apk",
+  "notes": "حماية أقوى للكود ومراجعة أمان شاملة وحجم أصغر.",
+  "sha256": "7fd4f35db73b71e49fc4fa32226702b3c06cb6f4f5d9b1dfe9416a7125d22a0d",
+  "size": 56238356
 }
