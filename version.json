@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "1.57",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.57/videodl-1.57.apk",
-  "notes": "خصائص جديدة: عدة روابط دفعة واحدة، قص مقطع، استخراج صوت وتحويل صيغ، وجودة حسب الشبكة.",
-  "sha256": "e8cccab563bc6e4d13d5c6eec54219630e793ea5b13b7c8a7b1d545f0c884758",
-  "size": 59802727
+  "versionCode": 58,
+  "versionName": "1.58",
+  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.58/videodl-1.58.apk",
+  "notes": "مدير تخزين وتنظيف آمن، إحصاءات تنزيل، واستئناف تلقائي عند عودة الشبكة.",
+  "sha256": "fdd8434aa4cb5702e695c97546a8a4aacea07ccbb21deca3f61c853c6361cc69",
+  "size": 59847339
 }
