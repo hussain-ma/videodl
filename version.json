@@ -1,8 +1,1 @@
-{
-  "versionCode": 59,
-  "versionName": "1.59",
-  "url": "https://github.com/hussain-ma/videodl/releases/download/v1.59/videodl-1.59.apk",
-  "notes": "حماية أقوى للكود ومراجعة أمان شاملة وحجم أصغر.",
-  "sha256": "7fd4f35db73b71e49fc4fa32226702b3c06cb6f4f5d9b1dfe9416a7125d22a0d",
-  "size": 56238356
-}
+{"versionCode":60,"versionName":"1.60","url":"https://github.com/hussain-ma/videodl/releases/download/v1.60/videodl-1.60.apk","notes":"إعادة تصميم شاملة بهوية صفحة التنزيل: ألوان وأيقونات وتبويبات متناسقة.","sha256":"a76fb24d5b657f475b27c4a81a02cf35acd35c83d11006feb44244191eb8f280","size":56234213}
